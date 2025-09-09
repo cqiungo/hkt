@@ -1,11 +1,9 @@
-import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import { Routes, Route } from 'react-router-dom'
 import './App.css'
-import hackathonGraphic from './assets/hackathon-graphic.svg'
-import naverLogo from './assets/naver-logo.svg'
-import { Button } from './components/ui/button'
 import Intro from './pages/intro'
 import Dashboard from './pages/dashboard'
 import BoardPage from './pages/boardpage'
+import MyCalendar from './pages/calendar'
 function App() {
   return (
       <Routes>
@@ -16,6 +14,9 @@ function App() {
           {/* Add more nested routes here */}
         </Route>
         <Route path="/boardpage" element={<Dashboard />}>
+          {/* Add more nested routes here */}
+        </Route>
+        <Route path="/calendar" element={<MyCalendar />}>
           {/* Add more nested routes here */}
         </Route>
       </Routes>

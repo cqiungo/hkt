@@ -7,7 +7,7 @@ import { CheckCircle2, Circle, CalendarIcon, Clock, ClipboardCheck } from "lucid
 import { cn } from "@/lib/utils"
 import { format } from "date-fns"
 import Chart from "@/components/chart"
-
+import {ComboboxDemo} from "@/components/ui/combobox"
 interface Todo {
   id: number
   text: string
@@ -88,9 +88,14 @@ export default function Dashboard() {
 
         <main className="flex-1 pt-6 pb-8 pl-14 pr-6 lg:pl-20 lg:pr-16 overflow-y-auto">
           {/* Dashboard Header */}
-          <div className="mb-8">
-            <h1 className="text-3xl font-bold text-slate-900 mb-2">Dashboard</h1>
-            <p className="text-slate-600">Overview of your recent and completed tasks</p>
+          <div className="mb-8 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+            <div>
+              <h1 className="text-3xl font-bold text-slate-900 mb-2">Dashboard</h1>
+              <p className="text-slate-600">Overview of your recent and completed tasks</p> 
+            </div>
+            <div>
+              <ComboboxDemo />
+            </div>
           </div>
 
           {/* Stats Overview */}
